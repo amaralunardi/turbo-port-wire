@@ -1,4 +1,4 @@
-baseURL="https://turbo-port-wire.pages.dev/"
+baseURL="https://turbo-port-wire.netlify.app/"
 title="Turbo Port Wire — Renewable Energy Tech"
 languageCode="en-us"
 [params]
